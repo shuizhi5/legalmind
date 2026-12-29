@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# 密钥 / 环境变量
+.env
+.env.local
+*.pem
+
+# 本地大文件（模型 / 向量库，自行生成）
+backend/models/
+backend/data/chroma/
+
+# 前端
+node_modules/
+frontend/dist/
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
